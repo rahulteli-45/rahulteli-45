@@ -12,10 +12,6 @@
 
 ## 🧠 About Me
 
-<p align="center">
-  <a href="#-lets-connect"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Building+intelligent+systems+with+Python;Exploring+RAG+and+NLP;Open+to+internships" alt="Building intelligent systems with Python"></a>
-</p>
-
 I'm a third-year B.Tech student in **Artificial Intelligence & Machine Learning** at **D.Y. Patil Agriculture and Technical University (DYP-ATU), Kolhapur**. I enjoy building intelligent systems with Python and using code to solve real-world problems.
 
 💼 **Open to internships and exciting projects**
