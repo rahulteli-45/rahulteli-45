@@ -1,18 +1,26 @@
-# Hi, I'm Rahul Teli 👋
+<h1 align="center">👋 Hi, I'm Rahul Teli</h1>
 
-### AI & ML Student | Python Developer | RAG & NLP
+<h3 align="center">AI &amp; ML Student · Python Developer · Exploring RAG &amp; NLP</h3>
 
-[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&width=500&lines=Building+intelligent+systems+with+Python;Exploring+RAG+and+NLP;Open+to+internships)](#-lets-connect)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rahul-teli-12b3543ba"><img src="https://img.shields.io/badge/LinkedIn-Rahul_Teli-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn: Rahul Teli"></a>
+  <a href="mailto:telirahu1481@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email: Contact me"></a>
+  <a href="https://github.com/rahulteli-45"><img src="https://img.shields.io/badge/GitHub-rahulteli--45-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub: rahulteli-45"></a>
+</p>
 
-[About](#-about-me) • [Skills](#-technical-skills) • [Work](#-featured-work) • [Certifications](#-certifications) • [Contact](#-lets-connect)
+---
+
+## 🧠 About Me
+
+<p align="center">
+  <a href="#-lets-connect"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Building+intelligent+systems+with+Python;Exploring+RAG+and+NLP;Open+to+internships" alt="Building intelligent systems with Python"></a>
+</p>
 
 I'm a third-year B.Tech student in **Artificial Intelligence & Machine Learning** at **D.Y. Patil Agriculture and Technical University (DYP-ATU), Kolhapur**. I enjoy building intelligent systems with Python and using code to solve real-world problems.
 
 💼 **Open to internships and exciting projects**
 
----
-
-## 🎯 About Me
+### 📡 Right Now
 
 - 🌱 **Focus:** Retrieval-Augmented Generation (RAG), NLP and Python development
 - 🔍 **Learning:** Machine learning pipelines, IoT applications, system design and clean code
@@ -124,6 +132,6 @@ rahul = {
 
 ⭐ *Thanks for visiting. Let's build something useful together!*
 
-[⬆️ Back to top](#hi-im-rahul-teli-)
+[⬆️ Back to top](#-hi-im-rahul-teli)
 
 </div>
