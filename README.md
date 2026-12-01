@@ -1,8 +1,8 @@
-<h1 align="center">👋 Hi, I'm Rahul Teli</h1>
+<h1>👋 Hi, I'm Rahul Teli</h1>
 
-<h3 align="center">AI &amp; ML Student · Python Developer · Exploring RAG &amp; NLP</h3>
+<h3>AI &amp; ML Student · Python Developer · Exploring RAG &amp; NLP</h3>
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/rahul-teli-12b3543ba"><img src="https://img.shields.io/badge/LinkedIn-Rahul_Teli-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn: Rahul Teli"></a>
   <a href="mailto:telirahu1481@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email: Contact me"></a>
   <a href="https://github.com/rahulteli-45"><img src="https://img.shields.io/badge/GitHub-rahulteli--45-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub: rahulteli-45"></a>
