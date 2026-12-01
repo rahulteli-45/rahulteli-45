@@ -2,12 +2,13 @@
 
 ### AI & ML Student | Python Developer | RAG & NLP
 
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&width=500&lines=Building+intelligent+systems+with+Python;Exploring+RAG+and+NLP;Open+to+internships)](#-lets-connect)
+
+[About](#-about-me) • [Skills](#-technical-skills) • [Work](#-featured-work) • [Certifications](#-certifications) • [Contact](#-lets-connect)
+
 I'm a third-year B.Tech student in **Artificial Intelligence & Machine Learning** at **D.Y. Patil Agriculture and Technical University (DYP-ATU), Kolhapur**. I enjoy building intelligent systems with Python and using code to solve real-world problems.
 
 💼 **Open to internships and exciting projects**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rahul-teli-12b3543ba)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:telirahu1481@gmail.com)
 
 ---
 
@@ -18,6 +19,18 @@ I'm a third-year B.Tech student in **Artificial Intelligence & Machine Learning*
 - 🤝 **Looking to:** Collaborate on meaningful projects and learn from developers and researchers
 - 📍 **Based in:** Kolhapur, Maharashtra, India
 
+### ⚡ Quick Snapshot
+
+```python
+rahul = {
+    "role": "Third-year AI & ML student",
+    "location": "Kolhapur, India",
+    "languages": ["Python", "Java", "SQL", "JavaScript"],
+    "focus": ["RAG", "NLP", "Python development"],
+    "open_to": ["Internships", "Exciting projects"],
+}
+```
+
 ---
 
 ## 💻 Technical Skills
@@ -25,6 +38,8 @@ I'm a third-year B.Tech student in **Artificial Intelligence & Machine Learning*
 **Languages and web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -78,4 +93,37 @@ I'm a third-year B.Tech student in **Artificial Intelligence & Machine Learning*
 
 ---
 
-⭐ *Thanks for visiting. Let's connect and build something useful together!*
+## 🤝 Let's Connect
+
+<div align="center">
+
+**Have an internship opening, a project idea or a question? I'd be glad to hear from you.**
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rahul-teli-12b3543ba)
+[![Send an Email](https://img.shields.io/badge/Send_an-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:telirahu1481@gmail.com)
+[![Follow on GitHub](https://img.shields.io/badge/Follow_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulteli-45)
+
+</div>
+
+<details>
+<summary><b>💬 What would you like to talk about? (click to expand)</b></summary>
+<br>
+
+| I want to... | Start here |
+| --- | --- |
+| 💼 Share an internship opportunity | [📩 Send details](mailto:telirahu1481@gmail.com?subject=Internship%20Opportunity) |
+| 🚀 Collaborate on a project | [📩 Pitch your idea](mailto:telirahu1481@gmail.com?subject=Project%20Collaboration) |
+| 🧠 Discuss AI, ML, RAG or NLP | [📩 Start a discussion](mailto:telirahu1481@gmail.com?subject=AI%20and%20ML%20Discussion) |
+| 👋 Say hello | [🔗 Connect on LinkedIn](https://www.linkedin.com/in/rahul-teli-12b3543ba) |
+
+</details>
+
+---
+
+<div align="center">
+
+⭐ *Thanks for visiting. Let's build something useful together!*
+
+[⬆️ Back to top](#hi-im-rahul-teli-)
+
+</div>
